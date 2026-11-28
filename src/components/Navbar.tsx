@@ -353,7 +353,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       )}
 
       {/* MOBILE BOTTOM NAVIGATION BAR */}
-      <nav className="lg:hidden fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-[#E5E7EB] z-30 px-2 py-1.5 shadow-[0_-2px_10px_rgba(0,0,0,0.03)]">
+      <nav className="lg:hidden fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-[#E5E7EB] z-30 px-2 pt-1.5 pb-[calc(0.375rem+env(safe-area-inset-bottom,0px))] shadow-[0_-2px_10px_rgba(0,0,0,0.03)]">
         <div className="flex items-center justify-around">
           {[
             { id: 'overview' as ActiveTab, label: 'Home', icon: Compass },

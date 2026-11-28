@@ -632,7 +632,7 @@ export default function App() {
       />
 
       {/* Minimalist Light Footer */}
-      <footer className="border-t border-[#E5E7EB] bg-white py-6 text-xs text-[#6B7280] lg:pl-64">
+      <footer className="border-t border-[#E5E7EB] bg-white pt-6 pb-[calc(5.5rem+env(safe-area-inset-bottom,0px))] lg:py-6 text-xs text-[#6B7280] lg:pl-64">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-3">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
             <div>
